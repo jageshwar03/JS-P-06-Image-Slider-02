@@ -1,0 +1,34 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+main{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.images{
+    height: 70vh;
+    width: 10vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 30px;
+    flex: 0.5;
+    cursor: pointer;
+    -webkit-transition: all 700ms ease-in;
+}
+.images.active{
+    flex: 5;
+}
+.active{
+    width: 50vh;
+}
